@@ -1,0 +1,104 @@
+:root {
+    --indian-post-red: #c8102e;
+    --indian-post-yellow: #ffcd00;
+    --indian-post-dark-red: #8b0000;
+    --indian-post-light-yellow: #ffe066;
+    --dark-bg: #121212; /* Real dark background for contrast */
+    --card-bg: #1e1e1e; /* Dark cards make the red/yellow pop */
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--dark-bg);
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(135deg, var(--indian-post-red), var(--indian-post-dark-red)) !important;
+    border-bottom: 2px solid var(--indian-post-yellow);
+    padding: 1rem 0;
+}
+
+/* Hero Section with Deep Crimson Gradient */
+.hero-section {
+    background: radial-gradient(circle at 10% 20%, rgba(200, 16, 46, 0.4) 0%, transparent 50%),
+                radial-gradient(circle at 90% 80%, rgba(200, 16, 46, 0.2) 0%, transparent 50%),
+                #121212;
+    min-vh: 100vh;
+}
+
+.hero-icon {
+    font-size: 14rem;
+    color: var(--indian-post-yellow);
+    filter: drop-shadow(0 0 30px rgba(255, 205, 0, 0.4));
+    animation: float 5s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, var(--indian-post-yellow), var(--indian-post-light-yellow));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Glassmorphism Search Container */
+.search-container {
+    background: rgba(200, 16, 46, 0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 2.5rem;
+    border: 1px solid rgba(255, 205, 0, 0.3);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.btn-warning {
+    background-color: var(--indian-post-yellow);
+    border: none;
+    color: #000;
+    transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+    background-color: var(--indian-post-light-yellow);
+    transform: scale(1.05);
+}
+
+/* Analytics & Results */
+.card {
+    background-color: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    transition: transform 0.3s ease;
+}
+
+.ai-insight-card {
+    background: linear-gradient(135deg, #1e1e1e, #2d050a);
+    border-left: 6px solid var(--indian-post-yellow) !important;
+    border-radius: 20px;
+}
+
+.badge.bg-info {
+    background-color: var(--indian-post-yellow) !important;
+    color: #000 !important;
+}
+
+/* Stats Row */
+.stats-row h3 {
+    color: var(--indian-post-yellow);
+}
+
+/* Animations */
+.fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
